@@ -1,0 +1,3 @@
+[submodule "Jumpard_app/Jumpard_app/claude-code-config"]
+	path = Jumpard_app/Jumpard_app/claude-code-config
+	url = https://github.com/trailofbits/claude-code-config.git

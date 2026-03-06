@@ -1,0 +1,39 @@
+/* ═══════════════════════════════════════════════════════
+   Button3D  –  Text glow effect (gold → orange on hover)
+
+   Shadow/transform/overlay handled by shared shadow3d.module.css.
+   This module ONLY adds the gold-orange text glow unique to buttons.
+   ═══════════════════════════════════════════════════════ */
+
+/* selector hook — intentionally no shadow/transform rules here */
+.button {}
+
+/* selector hook for wrapper hover targeting */
+.wrapper {}
+
+/* ── text transition setup ── */
+.text {
+  transition:
+    text-shadow 200ms ease-out,
+    filter 200ms ease-out,
+    color 200ms ease-out;
+}
+
+/* ── hover: gold text + gold-orange glow ── */
+.wrapper:hover .text {
+  color: #FFD700;
+  text-shadow:
+    0 0 14px rgba(255, 170, 0, 0.90),
+    0 0 32px rgba(255, 140, 0, 0.55),
+    0 0 56px rgba(255, 120, 0, 0.30);
+  filter: brightness(1.20);
+}
+
+/* ── active: slightly toned down ── */
+.wrapper:active .text {
+  color: #FFD700;
+  text-shadow:
+    0 0 10px rgba(255, 170, 0, 0.70),
+    0 0 24px rgba(255, 140, 0, 0.30);
+  filter: brightness(1.10);
+}
